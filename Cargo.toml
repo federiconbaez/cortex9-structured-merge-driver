@@ -1,0 +1,19 @@
+[package]
+name = "structured-merge-driver"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Merge driver de git que fusiona JSON y TOML por estructura (3 vías) y sólo deja conflicto cuando es semántico"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+
+serde_json = "1"
+toml_edit = "0.22"
+
+[dev-dependencies]
+proptest = "1"
+
+[[bin]]
+name = "smerge"
+path = "src/main.rs"
