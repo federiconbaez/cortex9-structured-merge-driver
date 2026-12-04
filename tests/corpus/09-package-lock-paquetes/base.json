@@ -1,0 +1,13 @@
+{
+  "lockfileVersion": 3,
+  "packages": {
+    "": {
+      "dependencies": {
+        "ms": "^2.1.3"
+      }
+    },
+    "node_modules/ms": {
+      "version": "2.1.3"
+    }
+  }
+}

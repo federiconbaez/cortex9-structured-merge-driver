@@ -1,0 +1,8 @@
+{
+  "nav": {
+    "home": "Inicio"
+  },
+  "errors": {
+    "404": "No encontrado"
+  }
+}

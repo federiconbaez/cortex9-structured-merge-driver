@@ -1,0 +1,13 @@
+# Servicio de pagos
+[package]
+name = "pay"
+version = "0.1.0"
+
+[dependencies]
+# HTTP
+axum = "0.7"
+sqlx = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = true

@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["DOM", "ES2022", "WebWorker"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true
+  }
+}

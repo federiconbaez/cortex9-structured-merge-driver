@@ -1,0 +1,11 @@
+# Servicio de pagos
+[package]
+name = "pay"
+version = "0.1.0"
+
+[dependencies]
+# HTTP
+axum = "0.7"
+
+[profile.release]
+opt-level = 2

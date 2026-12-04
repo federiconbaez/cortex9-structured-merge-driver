@@ -1,0 +1,6 @@
+[project]
+name = "tool"
+dependencies = [
+    "click>=8.1",
+    "rich>=13",
+]

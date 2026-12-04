@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "api",
+      "type": "node",
+      "program": "src/index.ts"
+    },
+    {
+      "name": "tests",
+      "type": "node",
+      "program": "node_modules/.bin/vitest"
+    }
+  ]
+}

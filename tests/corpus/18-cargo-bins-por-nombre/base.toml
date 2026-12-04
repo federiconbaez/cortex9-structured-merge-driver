@@ -1,0 +1,7 @@
+[package]
+name = "multi"
+version = "0.1.0"
+
+[[bin]]
+name = "a"
+path = "src/a.rs"

@@ -1,0 +1,7 @@
+[package]
+name = "lib"
+version = "1.3.0"
+
+[features]
+default = ["std"]
+std = []
